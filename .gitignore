@@ -1,0 +1,16 @@
+target/
+build/
+
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+src/main/resources/application.properties
+.env
+.env.*
+
+.DS_Store
+Thumbs.db
+*.log
